@@ -12,8 +12,6 @@ on:
       - "alpine/*"
       - ".github/workflows/build-alpine.yml"
   workflow_dispatch:
-  schedule:
-    - cron: "30 12 * * 5"
 
 concurrency:
   # SHA is added to the end if on `main` to let all main workflows run
