@@ -1,7 +1,7 @@
 # So we can copy yq into our container later
 FROM mikefarah/yq:4 AS yq
 
-FROM ubuntu:22.04
+FROM ubuntu:26.04
 
 ENV PYENV_ROOT=/root/.pyenv
 ENV PATH="$PYENV_ROOT/shims:$PYENV_ROOT/bin:$PATH"
