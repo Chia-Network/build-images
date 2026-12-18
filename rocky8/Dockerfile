@@ -1,4 +1,4 @@
-FROM rockylinux:8
+FROM rockylinux:10
 
 ENV PYENV_ROOT=/root/.pyenv
 ENV PATH="$PYENV_ROOT/shims:$PYENV_ROOT/bin:$PATH"
